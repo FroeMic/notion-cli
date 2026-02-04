@@ -68,7 +68,27 @@ notion search --api-key ntn_your_key_here
 
 In Notion, open a page or database, click **•••** → **Connections** → **Add connection** → select your integration.
 
-### 4. Test the Connection
+### 4. Build the CLI
+
+```bash
+npm install
+npm run build
+```
+
+Then either link it globally:
+
+```bash
+npm link  # Creates global 'notion' command
+notion users me
+```
+
+Or run directly without linking:
+
+```bash
+node dist/cli.js users me
+```
+
+### 5. Test the Connection
 
 ```bash
 notion users me
